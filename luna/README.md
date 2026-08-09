@@ -1,5 +1,6 @@
 Luna — Python Voice Assistant
 Luna is a simple voice assistant built with Python as a learning project.
+
 Features
 * 🎤 Voice commands
 * 🗣️ Female voice response
