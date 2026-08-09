@@ -15,6 +15,7 @@ Libraries Used
 * `pywin32` — Windows voice/text-to-speech
 * `Pygame` — MP3 playback
 * `OpenAI` — AI responses
+  
 What I Learned
 This project helped me practice:
 * Functions
